@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Najbolje selidbe i prevoz robe",
+  "description": "Najbrži i najpouzdaniji selidbe u Nišu i okolini. Profesionalna usluga sa garancijom.",
+  "telephone": "+381607662411",
+  "email": "info@selidbe.rs",
+  "areaServed": "Niš i okolina",
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "00:00",
+    "closes": "23:59"
+  }
+}
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Najbolje selidbe i prevoz robe</title>
+<meta property="og:title" content="Najbolje selidbe i prevoz robe">
+<meta property="og:description" content="Najbrži i najpouzdaniji selidbe u Nišu i okolini. Profesionalna usluga sa garancijom.">
+<meta property="og:image" content="./hero.webp">
+<meta property="og:type" content="website" />
+<style>
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#1a1a2e;line-height:1.6}
+
+  /* ── SECTION 1: HERO & SERVICES ── */
+  .hero{
+    min-height:100vh;
+    background:linear-gradient(145deg,#0b1e31 0%,#0f3443 40%,#1a5276 100%);
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:4rem 1.5rem 3rem;
+  }
+  .hero-top{
+    max-width:800px;
+    text-align:center;
+    margin-bottom:3rem;
+  }
+  .hero-top .tag{
+    display:inline-block;
+    font-size:.75rem;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:#5dade2;
+    border:1px solid rgba(93,173,226,.35);
+    padding:.35rem 1rem;
+    border-radius:50px;
+    margin-bottom:1.25rem;
+  }
+  .hero-top h1{
+    font-size:clamp(2rem,5.5vw,3.5rem);
+    font-weight:800;
+    line-height:1.15;
+    margin-bottom:.75rem;
+  }
+  .hero-top p{
+    font-size:1.1rem;
+    color:rgba(255,255,255,.75);
+    max-width:500px;
+    margin:0 auto;
+  }
+
+  /* stats */
+  .stats{
+    display:flex;
+    gap:3rem;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-bottom:3.5rem;
+  }
+  .stat{text-align:center}
+   .stat-num{font-size:2.6rem;font-weight:800;color:#f0c040}
+   .stat-num.always-on{animation:pulse-glow 2s ease-in-out infinite}
+   @keyframes pulse-glow{
+     0%,100%{text-shadow:0 0 8px rgba(240,192,64,.3)}
+     50%{text-shadow:0 0 20px rgba(240,192,64,.8),0 0 40px rgba(240,192,64,.3)}
+   }
+  .stat-label{font-size:.85rem;color:rgba(255,255,255,.6);margin-top:.15rem}
+
+  /* section titles */
+  .section-title{
+    font-size:1.5rem;font-weight:700;
+    text-align:center;margin-bottom:.4rem;
+  }
+  .section-sub{
+    text-align:center;color:rgba(255,255,255,.65);
+    max-width:460px;margin-bottom:2rem;font-size:.95rem;
+  }
+
+  /* service cards */
+  .services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:1.25rem;
+    max-width:960px;width:100%;
+    margin-bottom:3.5rem;
+  }
+  .card{
+    background:rgba(255,255,255,.06);
+    border:1px solid rgba(255,255,255,.1);
+    border-radius:16px;
+    padding:2rem;
+    transition:transform .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);border-color:rgba(93,173,226,.4)}
+  .card h3{font-size:1.1rem;font-weight:700;margin-bottom:.5rem}
+  .card p{font-size:.9rem;color:rgba(255,255,255,.7);line-height:1.55;margin-bottom:.75rem}
+  .card ul{list-style:none}
+  .card li{font-size:.88rem;color:rgba(255,255,255,.75);padding:.2rem 0}
+  .card li::before{content:"\2713\0020";color:#5dade2;font-weight:700}
+
+  /* why us */
+  .why-title{margin-bottom:1.5rem}
+  .why-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:1rem;max-width:960px;width:100%;
+    margin-bottom:3rem;
+  }
+  .why-item{
+    background:rgba(255,255,255,.05);
+    border-radius:12px;
+    padding:1.25rem;
+    text-align:center;
+  }
+  .why-item h4{font-size:.95rem;margin-bottom:.35rem;color:#f0c040}
+  .why-item p{font-size:.82rem;color:rgba(255,255,255,.6);line-height:1.45}
+
+  /* scroll CTA */
+  .scroll-cta{
+    display:inline-flex;
+    align-items:center;gap:.5rem;
+    color:rgba(255,255,255,.7);
+    text-decoration:none;font-size:.9rem;
+    margin-top:auto;padding-top:1rem;
+    transition:color .2s;
+  }
+  .scroll-cta:hover{color:#fff}
+  .scroll-arrow{
+    display:inline-block;
+    animation:bounce 2s infinite;
+    font-size:1.2rem;
+  }
+  @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+
+  /* ── SECTION 2: CONTACT ── */
+  .contact{
+    position:relative;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:4rem 1.5rem;
+    overflow:hidden;
+  }
+  .contact{
+    background-color:#0b1e31;
+  }
+  .contact::before{
+    content:'';
+    position:absolute;
+    inset:0;
+    background-image:url('./hero.webp');
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index:0;
+  }
+  .contact::after{
+    content:'';
+    position:absolute;
+    inset:0;
+    background:rgba(240,244,248,0.1);
+    z-index:0;
+  }
+  .contact > *{position:relative;z-index:1}
+  .contact .section-title{color:#fff;text-shadow:0 0 4px rgba(0,0,0,.5),0 1px 2px rgba(0,0,0,.3)}
+  .contact .section-sub{color:#e0e6ed;margin-bottom:2.5rem;text-shadow:0 0 4px rgba(0,0,0,.5),0 1px 2px rgba(0,0,0,.3)}
+
+  .contact-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:1.5rem;max-width:900px;width:100%;
+  }
+  .c-card{
+    background:#fff;
+    border-radius:16px;
+    padding:2rem 1.5rem;
+    text-align:center;
+    box-shadow:0 1px 8px rgba(0,0,0,.04),0 4px 20px rgba(0,0,0,.03);
+    transition:transform .2s,box-shadow .2s;
+  }
+  .c-card:hover{transform:translateY(-3px);box-shadow:0 4px 16px rgba(0,0,0,.07),0 8px 32px rgba(0,0,0,.05)}
+  .c-icon{
+    width:48px;height:48px;
+    border-radius:12px;
+    background:linear-gradient(135deg,#0f3443,#1a5276);
+    display:flex;align-items:center;justify-content:center;
+    margin:0 auto 1rem;
+  }
+  .c-icon svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .c-card h3{font-size:1rem;font-weight:700;color:#0b1e31;margin-bottom:.5rem}
+  .c-card p{font-size:.9rem;color:#5a6a7a;line-height:1.55}
+  .c-card a{color:#1a5276;text-decoration:none;font-weight:600;transition:color .2s}
+  .c-card a:hover{color:#0f3443;text-decoration:underline}
+
+  @media(max-width:600px){
+    .stats{gap:1.8rem}
+    .stat-num{font-size:2rem}
+    .hero{padding:3rem 1.25rem 2rem}
+    .contact{padding:3rem 1.25rem}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:0s!important;animation-iteration-count:1!important;transition-duration:0s!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══ SECTION 1: ABOUT & SERVICES ═══ -->
+<main>
+<section class="hero">
+  <div class="hero-top">
+    <span class="tag">Niš i okolina</span>
+    <h1>Najbolje selidbe i prevoz robe</h1>
+    <p>Najbrži i najpouzdaniji u Nišu i okolini. Profesionalna usluga sa garancijom.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="stat-num" data-target="500">0</div><div class="stat-label">Zadovoljnih klijenata</div></div>
+    <div class="stat"><div class="stat-num" data-target="10">0</div><div class="stat-label">Godina iskustva</div></div>
+    <div class="stat"><div class="stat-num always-on">24/7</div><div class="stat-label">Dostupni smo</div></div>
+  </div>
+
+  <h2 class="section-title">Naše usluge</h2>
+  <p class="section-sub">Profesionalne usluge selidbi i prevoza robe sa garancijom.</p>
+
+  <div class="services">
+    <div class="card">
+      <h3>Brzo i pouzdano</h3>
+      <p>Brzo i pouzdano prebacujemo vašu robu sa maksimalnom pažnjom. Sve je osigurano.</p>
+      <ul><li>Brzo prebacivanje</li><li>Siguran transport</li><li>Osiguranje uključeno</li></ul>
+    </div>
+    <div class="card">
+      <h3>Sigurnost garantovana</h3>
+      <p>Vaša roba je sigurna sa nama. Profesionalni tim sa iskustvom od 10+ godina.</p>
+      <ul><li>Profesionalni tim</li><li>Moderni vozni park</li><li>Osigurana roba</li></ul>
+    </div>
+    <div class="card">
+      <h3>Dostupni svuda</h3>
+      <p>Dostupni u Nišu i svim okolnim gradovima. Fleksibilno raspolaganje vremenom.</p>
+      <ul><li>Niš i okolina</li><li>Fleksibilno vreme</li><li>Brz odgovor</li></ul>
+    </div>
+  </div>
+
+  <h2 class="section-title why-title">Zašto izabrati nas?</h2>
+  <div class="why-grid">
+    <div class="why-item"><h4>Iskusan tim</h4><p>Naš tim ima više od 10 godina iskustva u transportu i selidbi.</p></div>
+    <div class="why-item"><h4>Brz odgovor</h4><p>Odgovaramo u roku od 30 minuta i dolazimo na vreme.</p></div>
+    <div class="why-item"><h4>Osiguranje</h4><p>Sve je osigurano. Vaša roba je zaštićena od početka do kraja.</p></div>
+    <div class="why-item"><h4>Povoljne cene</h4><p>Konkurentne cene bez skrivenih troškova. Dogovor na početku.</p></div>
+  </div>
+
+  <a href="#contact" class="scroll-cta">
+    Kontaktirajte nas <span class="scroll-arrow">↓</span>
+  </a>
+</section>
+
+<!-- ═══ SECTION 2: CONTACT ═══ -->
+<section class="contact" id="contact">
+  <h2 class="section-title">Kontaktirajte nas</h2>
+  <p class="section-sub">Pozovi nas, pošalji email ili nas poseti. Tu smo za vas.</p>
+
+  <div class="contact-grid">
+    <div class="c-card">
+      <div class="c-icon">
+        <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </div>
+      <h3>Pozovi nas</h3>
+      <p><a href="tel:+381607662411">+381 60 766 2411</a></p>
+      <p style="margin-top:.3rem;">Dostupni 24/7</p>
+    </div>
+    <div class="c-card">
+      <div class="c-icon">
+        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      </div>
+      <h3>Email</h3>
+      <p><a href="mailto:info@selidbe.rs">info@selidbe.rs</a></p>
+    </div>
+    <div class="c-card">
+      <div class="c-icon">
+        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      </div>
+      <h3>Lokacija</h3>
+      <p>Niš i okolina<br>Pokrivamo sve gradove u regiji</p>
+    </div>
+    <div class="c-card">
+      <div class="c-icon">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      </div>
+      <h3>Radno vreme</h3>
+      <p>Ponedeljak - Nedelja<br>00:00 - 24:00</p>
+    </div>
+  </div>
+  </section>
+</main>
+
+<script defer>
+    document.addEventListener('DOMContentLoaded', () => {
+      const stats = document.querySelectorAll('.stat-num[data-target]');
+      const duration = 2000;
+      const startValues = Array.from(stats).map(() => 0);
+      const endValues = Array.from(stats).map(el => parseInt(el.dataset.target));
+
+      const animate = (start, end, el) => {
+        const startTime = performance.now();
+        const update = (now) => {
+          const elapsed = now - startTime;
+          const progress = Math.min(elapsed / duration, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          const current = Math.floor(start + (end - start) * eased);
+          el.textContent = current + '+';
+          if (progress < 1) requestAnimationFrame(update);
+        };
+        requestAnimationFrame(update);
+      };
+
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const el = entry.target;
+            const target = parseInt(el.dataset.target);
+            animate(0, target, el);
+            observer.unobserve(el);
+          }
+        });
+      }, { threshold: 0.5 });
+
+      stats.forEach(stat => observer.observe(stat));
+    });
+  </script>
+</body>
+</html>
